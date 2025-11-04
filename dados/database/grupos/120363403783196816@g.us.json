@@ -1,0 +1,49 @@
+{
+  "mark": {},
+  "createdAt": "2025-10-30T02:00:22.953Z",
+  "groupName": "Cup",
+  "modogold": false,
+  "minMessage": null,
+  "moderators": [],
+  "allowedModCommands": [],
+  "mutedUsers": {},
+  "levelingEnabled": false,
+  "contador": [
+    {
+      "id": "9939292581953@lid",
+      "msg": 91,
+      "cmd": 12,
+      "figu": 11,
+      "pushname": "Bruno Cruz",
+      "firstSeen": "2025-10-30T02:00:22.955Z",
+      "lastActivity": "2025-11-03T23:03:36.838Z"
+    },
+    {
+      "id": "76751434735811@lid",
+      "msg": 49,
+      "cmd": 15,
+      "figu": 4,
+      "pushname": "Welison_RX",
+      "firstSeen": "2025-10-30T02:15:28.530Z",
+      "lastActivity": "2025-11-04T01:06:28.023Z"
+    },
+    {
+      "id": "165648315449358@lid",
+      "msg": 4,
+      "cmd": 0,
+      "figu": 1,
+      "pushname": "Bruno Cruz",
+      "firstSeen": "2025-10-30T02:20:28.813Z",
+      "lastActivity": "2025-10-31T18:38:43.576Z"
+    },
+    {
+      "id": "248039226798278@lid",
+      "msg": 55,
+      "cmd": 0,
+      "figu": 3,
+      "pushname": "Gustavo",
+      "firstSeen": "2025-10-31T15:11:45.630Z",
+      "lastActivity": "2025-11-03T23:59:15.527Z"
+    }
+  ]
+}

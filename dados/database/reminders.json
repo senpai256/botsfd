@@ -1,0 +1,26 @@
+{
+  "reminders": [
+    {
+      "id": "31a30fe0df23",
+      "userId": "37143112073321@lid",
+      "chatId": "120363199406891295@g.us",
+      "createdByName": "Barriguinha",
+      "createdAt": "2025-10-31T01:03:56.138Z",
+      "at": 1761899400000,
+      "message": "acordar",
+      "status": "sent",
+      "sentAt": "2025-11-01T02:15:11.187Z"
+    },
+    {
+      "id": "99e5c13b08cb",
+      "userId": "125859973304333@lid",
+      "chatId": "120363199406891295@g.us",
+      "createdByName": "Rafael",
+      "createdAt": "2025-11-02T01:45:15.100Z",
+      "at": 1762049715100,
+      "message": "que joão gabriel e fundido",
+      "status": "sent",
+      "sentAt": "2025-11-02T21:59:34.614Z"
+    }
+  ]
+}

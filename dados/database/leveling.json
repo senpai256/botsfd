@@ -1,0 +1,245 @@
+{
+  "users": {
+    "80354962604048@lid": {
+      "level": 5,
+      "xp": 16,
+      "patent": "Explorador",
+      "messages": 65,
+      "commands": 31
+    },
+    "9939292581953@lid": {
+      "level": 6,
+      "xp": 30,
+      "patent": "Explorador",
+      "messages": 93,
+      "commands": 35
+    },
+    "80225828389081@lid": {
+      "level": 2,
+      "xp": 15,
+      "patent": "Aprendiz",
+      "messages": 20,
+      "commands": 3
+    },
+    "37164704366614@lid": {
+      "level": 1,
+      "xp": 15,
+      "patent": "Iniciante",
+      "messages": 3,
+      "commands": 0
+    },
+    "165648315449358@lid": {
+      "level": 1,
+      "xp": 35,
+      "patent": "Iniciante",
+      "messages": 6,
+      "commands": 1
+    },
+    "37143112073321@lid": {
+      "level": 4,
+      "xp": 9,
+      "patent": "Aprendiz",
+      "messages": 49,
+      "commands": 19
+    },
+    "258862208839815@lid": {
+      "level": 1,
+      "xp": 5,
+      "patent": "Iniciante",
+      "messages": 1,
+      "commands": 0
+    },
+    "51020520521849@lid": {
+      "level": 10,
+      "xp": 159,
+      "patent": "Aventureiro",
+      "messages": 229,
+      "commands": 74
+    },
+    "91543251771588@lid": {
+      "level": 3,
+      "xp": 10,
+      "patent": "Aprendiz",
+      "messages": 39,
+      "commands": 5
+    },
+    "66800180006978@lid": {
+      "level": 2,
+      "xp": 105,
+      "patent": "Aprendiz",
+      "messages": 33,
+      "commands": 8
+    },
+    "106231804993612@lid": {
+      "level": 1,
+      "xp": 20,
+      "patent": "Iniciante",
+      "messages": 4,
+      "commands": 0
+    },
+    "121878370877626@lid": {
+      "level": 5,
+      "xp": 61,
+      "patent": "Explorador",
+      "messages": 73,
+      "commands": 32
+    },
+    "125859973304333@lid": {
+      "level": 6,
+      "xp": 140,
+      "patent": "Explorador",
+      "messages": 88,
+      "commands": 62
+    },
+    "93926975361236@lid": {
+      "level": 1,
+      "xp": 30,
+      "patent": "Iniciante",
+      "messages": 5,
+      "commands": 1
+    },
+    "102860456988807@lid": {
+      "level": 1,
+      "xp": 5,
+      "patent": "Iniciante",
+      "messages": 1,
+      "commands": 0
+    },
+    "174882662957295@lid": {
+      "level": 1,
+      "xp": 5,
+      "patent": "Iniciante",
+      "messages": 1,
+      "commands": 0
+    },
+    "80144593113266@lid": {
+      "level": 1,
+      "xp": 10,
+      "patent": "Iniciante",
+      "messages": 2,
+      "commands": 0
+    },
+    "107022481658073@lid": {
+      "level": 1,
+      "xp": 30,
+      "patent": "Iniciante",
+      "messages": 6,
+      "commands": 0
+    },
+    "144310951493785@lid": {
+      "level": 1,
+      "xp": 5,
+      "patent": "Iniciante",
+      "messages": 1,
+      "commands": 0
+    },
+    "280061999591567@lid": {
+      "level": 1,
+      "xp": 10,
+      "patent": "Iniciante",
+      "messages": 2,
+      "commands": 0
+    },
+    "247695159607483@lid": {
+      "level": 1,
+      "xp": 5,
+      "patent": "Iniciante",
+      "messages": 1,
+      "commands": 0
+    }
+  },
+  "patents": [
+    {
+      "name": "Iniciante",
+      "minLevel": 1
+    },
+    {
+      "name": "Aprendiz",
+      "minLevel": 2
+    },
+    {
+      "name": "Explorador",
+      "minLevel": 5
+    },
+    {
+      "name": "Aventureiro",
+      "minLevel": 10
+    },
+    {
+      "name": "Veterano",
+      "minLevel": 15
+    },
+    {
+      "name": "Mestre",
+      "minLevel": 20
+    },
+    {
+      "name": "Lenda",
+      "minLevel": 25
+    },
+    {
+      "name": "Herói",
+      "minLevel": 30
+    },
+    {
+      "name": "Conquistador",
+      "minLevel": 35
+    },
+    {
+      "name": "Imperador",
+      "minLevel": 40
+    },
+    {
+      "name": "Deus",
+      "minLevel": 50
+    },
+    {
+      "name": "Titã",
+      "minLevel": 60
+    },
+    {
+      "name": "Soberano",
+      "minLevel": 70
+    },
+    {
+      "name": "Celestial",
+      "minLevel": 80
+    },
+    {
+      "name": "Imortal",
+      "minLevel": 90
+    },
+    {
+      "name": "Divindade",
+      "minLevel": 100
+    },
+    {
+      "name": "Cosmico",
+      "minLevel": 120
+    },
+    {
+      "name": "Eterno",
+      "minLevel": 140
+    },
+    {
+      "name": "Supremo",
+      "minLevel": 160
+    },
+    {
+      "name": "Omnipotente",
+      "minLevel": 180
+    },
+    {
+      "name": "Transcendente",
+      "minLevel": 200
+    },
+    {
+      "name": "Absoluto",
+      "minLevel": 250
+    },
+    {
+      "name": "Infinito",
+      "minLevel": 300
+    }
+  ]
+}
